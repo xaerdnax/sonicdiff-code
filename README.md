@@ -10,9 +10,9 @@ Pobieranie / Download: [xaerdnax.github.io/sonicdiff-download](https://xaerdnax.
 
 ## Wybrane moduły / Selected Modules
 
-* **`SpectralTransform.cs`** — Dekodowanie próbek PCM przy użyciu biblioteki NAudio, okno Hanna, obliczanie szybkiej transformaty Fouriera (FFT) oraz algorytm wyznaczania realnej częstotliwości odcięcia pasma *(PCM decoding via NAudio, Hann windowing, FFT magnitude extraction, and bandwidth cutoff estimation)*.
-* **`LocalizationService.cs`** — Słowniki językowe PL / EN umożliwiające przełączanie języka całego interfejsu w locie bez ponownego uruchamiania aplikacji *(Polish and English resource dictionaries with instant runtime UI switching)*.
-* **`RelayCommand.cs`** — Lekka implementacja wzorca `ICommand` wspierająca asynchroniczne i warunkowe wiązanie akcji w widoku WPF *(Lightweight `ICommand` implementation supporting conditional execution and MVVM data binding)*.
+* **`SpectralTransform.cs`** - Dekodowanie próbek PCM przy użyciu biblioteki NAudio, okno Hanna, obliczanie szybkiej transformaty Fouriera (FFT) oraz algorytm wyznaczania realnej częstotliwości odcięcia pasma *(PCM decoding via NAudio, Hann windowing, FFT magnitude extraction, and bandwidth cutoff estimation)*.
+* **`LocalizationService.cs`** - Słowniki językowe PL / EN umożliwiające przełączanie języka całego interfejsu w locie bez ponownego uruchamiania aplikacji *(Polish and English resource dictionaries with instant runtime UI switching)*.
+* **`RelayCommand.cs`** - Lekka implementacja wzorca `ICommand` wspierająca asynchroniczne i warunkowe wiązanie akcji w widoku WPF *(Lightweight `ICommand` implementation supporting conditional execution and MVVM data binding)*.
 
 ---
 
